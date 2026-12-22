@@ -1,0 +1,26 @@
+{
+  "record_count": 24,
+  "field_count": 5,
+  "components": {
+    "storage": 10,
+    "network": 7,
+    "compute": 7
+  },
+  "environments": {
+    "preview": 13,
+    "local": 11
+  },
+  "requests_range": [
+    222,
+    9897
+  ],
+  "storage_gb_range": [
+    2,
+    10
+  ],
+  "unit_cost_range": [
+    20,
+    34
+  ],
+  "note": "unit_cost has no currency or billing-period definition in the supplied dictionary."
+}

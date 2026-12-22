@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,PASS: 24 records and valid schema/values.,PASS: 24 records; No validation errors.,PASS,evidence/T01-normal.txt
+T02,Missing or empty input,Reject empty dataset with a clear message.,Input contains no records.,PASS,evidence/T02-empty.txt
+T03,Constraint violation,Reject negative requests value.,requests must be non-negative.,PASS,evidence/T03-constraint.txt

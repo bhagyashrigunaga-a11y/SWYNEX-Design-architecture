@@ -1,0 +1,17 @@
+flowchart TB
+    U[Demo user / browser] -->|HTTPS| EDGE[Public entry point / HTTPS gateway]
+    subgraph NET[Network boundary: isolated demo VPC]
+      EDGE --> APP[Private application service]
+      APP --> STORE[(Private object storage bucket)]
+      APP --> LOG[Central logs and monitoring]
+      subgraph ID[Identity boundary]
+        IDP[Demo identity provider]
+        ROLE[Least-privilege application role]
+      end
+      U -. sign-in .-> IDP
+      IDP -. short-lived identity token .-> APP
+      ROLE -. scoped access .-> STORE
+    end
+    DATA[Supplied practice-data.csv] --> LOCAL[Local validation and transformation]
+    LOCAL --> OUT[Validated output CSV and test evidence]
+    OUT -. simulated deployment artifact .-> APP

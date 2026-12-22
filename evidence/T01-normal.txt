@@ -1,0 +1,4 @@
+T01 - Normal input
+Expected: PASS: 24 records and valid schema/values.
+Observed: PASS: 24 records; No validation errors.
+Result: PASS

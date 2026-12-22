@@ -1,0 +1,5 @@
+Supplied files preserved in input/:
+- practice-data.csv: 24 records, 5 fields
+- data-dictionary.csv: 5 field definitions
+- mock-input.json: 24 JSON records mirroring the supplied practice data
+- validation-template.csv: three test rows (T01-T03)

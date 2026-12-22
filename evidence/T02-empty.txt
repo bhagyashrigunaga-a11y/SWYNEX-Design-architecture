@@ -1,0 +1,4 @@
+T02 - Missing or empty input
+Expected: Reject empty dataset with a clear message.
+Observed: Input contains no records.
+Result: PASS
